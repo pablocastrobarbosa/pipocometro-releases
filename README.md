@@ -25,6 +25,7 @@ instalado lado a lado com o app de produção e usa dados separados.
 - O banco de teste expira em **24/12/2026** e os dados podem ser apagados.
 - Não use dados reais, nem senhas que você usa em outros serviços.
 - O login Google está desativado no Lab; use e-mail e senha.
+- O push nativo está desativado no Lab; nenhuma notificação é registrada.
 - Não há atualização automática: cada versão é um novo download.
 
 ## Como instalar

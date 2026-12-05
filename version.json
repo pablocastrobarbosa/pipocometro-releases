@@ -1,0 +1,9 @@
+{
+  "lab": {
+    "versionCode": 4,
+    "version": "1.0",
+    "downloadUrl": "https://github.com/pablocastrobarbosa/pipocometro-releases/releases/download/lab-1.0/pipocometro-lab.apk",
+    "notesUrl": "https://github.com/pablocastrobarbosa/pipocometro-releases/releases/tag/lab-1.0",
+    "sha256": "2aea606a3e134638d6d234ac4bc3bd521814a42705eb00431987799125231a84"
+  }
+}

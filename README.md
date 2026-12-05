@@ -24,9 +24,19 @@ instalado lado a lado com o app de produção e usa dados separados.
 - A API no Render free hiberna; a primeira conexão pode demorar ~30–60 s.
 - O banco de teste expira em **24/12/2026** e os dados podem ser apagados.
 - Não use dados reais, nem senhas que você usa em outros serviços.
-- O login Google está desativado no Lab; use e-mail e senha.
+- O login Google está habilitado no Lab, com um client Android próprio; e-mail e senha
+  também funcionam.
 - O push nativo está desativado no Lab; nenhuma notificação é registrada.
-- Não há atualização automática: cada versão é um novo download.
+- A atualização é manual no APK sideload: use **Sobre → Atualizações → Verificar atualização**.
+  Na Google Play (futuro), a loja gerencia as atualizações.
+
+## Atualizações
+
+- **APK sideload:** o botão **Verificar atualização** (em Sobre) consulta o manifesto
+  `version.json` deste repositório, compara o `versionCode` e abre o download no navegador.
+  A instalação é confirmada por você.
+- **Google Play:** quando o app for publicado, a própria loja gerencia as atualizações. O
+  mesmo botão detecta a instalação pela Play e abre a ficha do app na loja.
 
 ## Como instalar
 

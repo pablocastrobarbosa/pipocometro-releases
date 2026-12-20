@@ -16,13 +16,13 @@ Binários oficiais do **Pipocômetro** para Android. O código-fonte é privado.
 ## O que é o Lab
 
 O Lab é o app de teste permanente do Pipocômetro. Ele usa a mesma base do app final, mas
-aponta para o ambiente de staging no Render. Como o pacote é diferente, ele pode ficar
-instalado lado a lado com o app de produção e usa dados separados.
+aponta para o ambiente de staging (API no Render e banco no Neon). Como o pacote é diferente,
+ele pode ficar instalado lado a lado com o app de produção e usa dados separados.
 
 ### Limitações
 
 - A API no Render free hiberna; a primeira conexão pode demorar ~30–60 s.
-- O banco de teste expira em **24/12/2026** e os dados podem ser apagados.
+- O banco de teste fica no Neon (plano free) e os dados podem ser apagados sem aviso.
 - Não use dados reais, nem senhas que você usa em outros serviços.
 - O login Google está habilitado no Lab, com um client Android próprio; e-mail e senha
   também funcionam.
